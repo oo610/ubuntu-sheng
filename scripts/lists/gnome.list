@@ -11,3 +11,37 @@ gnome-tweaks
 xdg-desktop-portal-gnome
 gdm3
 pipewire-alsa
+
+# ---- 桌面完整性（Dock / 壁纸 / 常用应用）----
+gnome-shell-extension-ubuntu-dock
+gnome-shell-extension-desktop-icons-ng
+gnome-backgrounds
+ubuntu-wallpapers
+yaru-theme-gtk
+yaru-theme-icon
+yaru-theme-sound
+yaru-theme-gnome-shell
+gnome-text-editor
+gnome-calculator
+gnome-disk-utility
+gnome-system-monitor
+gnome-screenshot
+gnome-font-viewer
+file-roller
+eog
+evince
+
+# ---- 中文：字体 / 本地化 / 输入法 ----
+fonts-noto-cjk
+fonts-wqy-microhei
+fonts-wqy-zenhei
+language-pack-gnome-zh-hans
+language-pack-zh-hans
+ibus
+ibus-libpinyin
+
+# ---- 浏览器（原生 deb，非 snap）----
+epiphany-browser
+
+# ---- 与电脑互传文件 ----
+openssh-server
